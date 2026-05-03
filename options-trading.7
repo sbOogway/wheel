@@ -1,0 +1,65 @@
+.\" Man page generated from reStructuredText
+.\" by the Docutils 0.22.4 manpage writer.
+.
+.
+.nr rst2man-indent-level 0
+.
+.de1 rstReportMargin
+\\$1 \\n[an-margin]
+level \\n[rst2man-indent-level]
+level margin: \\n[rst2man-indent\\n[rst2man-indent-level]]
+-
+\\n[rst2man-indent0]
+\\n[rst2man-indent1]
+\\n[rst2man-indent2]
+..
+.de1 INDENT
+.\" .rstReportMargin pre:
+. RS \\$1
+. nr rst2man-indent\\n[rst2man-indent-level] \\n[an-margin]
+. nr rst2man-indent-level +1
+.\" .rstReportMargin post:
+..
+.de UNINDENT
+. RE
+.\" indent \\n[an-margin]
+.\" old: \\n[rst2man-indent\\n[rst2man-indent-level]]
+.nr rst2man-indent-level -1
+.\" new: \\n[rst2man-indent\\n[rst2man-indent-level]]
+.in \\n[rst2man-indent\\n[rst2man-indent-level]]u
+..
+.TH "Options Trading" "" "" ""
+.SH Name
+Options Trading \- 
+.sp
+Notes on options trading strategies and the wheel
+Introduction
+.sp
+This document is a collection of notes written to help me understand the options trading strategy, with a particular focus on the wheel.
+.SH Definition
+.sp
+Option strategies are the simultaneous, and often mixed, buying or selling of one or more options that differ in one or more of the options\(aq variables.
+.sp
+\fBCall options\fP, simply known as \fBCalls\fP, give the buyer a right to buy a particular stock at that option\(aqs strike price. Opposite to that are \fBPut options\fP, simply known as \fBPuts\fP, which give the buyer the right to sell a particular stock at the option\(aqs strike price.
+.sp
+This is often done to gain exposure to a specific type of opportunity or risk while eliminating other risks as part of a trading strategy. A very straightforward strategy might simply be the buying or selling of a single option; however, option strategies often refer to a combination of simultaneous buying and or selling of options.
+.sp
+Options strategies allow traders to profit from movements in the underlying assets based on market sentiment:
+.INDENT 0.0
+.IP \(bu 2
+Bullish
+.IP \(bu 2
+Bearish
+.IP \(bu 2
+Neutral
+.UNINDENT
+.sp
+In the case of neutral strategies, they can be further classified into those that are bullish on volatility, measured by the lowercase Greek letter sigma (σ), and those that are bearish on volatility. Traders can also profit off time decay, measured by the uppercase Greek letter theta (Θ), when the stock market has low volatility. The option positions used can be long and/or short positions in calls and puts.
+.SH The Wheel
+.SS Introduction
+.sp
+I saw this strategy mentioned on reddit and it caught my eye because a significant number of people have claimed that it works.
+.SS Definition
+.sp
+The \fBwheel\fP strategy consists on using \fBcollateral\fP to sell \fBcovered calls\fP and \fBcash secured puts\fP to collect \fBbuyers premium\fP\&.
+.\" End of generated man page.
